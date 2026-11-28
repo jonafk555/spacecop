@@ -1,0 +1,9 @@
+# Build artifacts (SpaceCOP-NG builds inside a cFS tree, not here)
+build/
+*.o
+*.so
+*.a
+*.exe
+# Editor / OS
+.DS_Store
+*.swp
